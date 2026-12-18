@@ -1,0 +1,7 @@
+{
+    "item.glideraddon.jetpack_glider": "Планер-Джетпак",
+    "itemGroup.glideraddon": "Glider Addon",
+	"key.glideraddon.toggle_wings": "Открыть/закрыть крылья планера",
+    "key.glideraddon.toggle_flight_mode": "Сменить режим полёта",
+    "key.categories.glideraddon": "Glider Addon"
+}
